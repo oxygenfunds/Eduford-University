@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="star.css">
+ <script src="https://kit.fontawesome.com/f08ef06bb1.js" crossorigin="anonymous"></script>
+<title> Eduford site </title>
+<style>
+
+
+    nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #333;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav .logo img {
+            height: 40px;
+        }
+
+        .nav-links ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        course style 
+
+.course {
+    padding: 40px 20px;
+    text-align: center;
+    color: red; /* All text in this section will be red */
+    background-color: #f9f9f9; /* optional light background for contrast */
+    font-family: Arial, sans-serif;
+}
+
+.course h1.we {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.course .row {
+    display: flex;
+    flex-wrap: wrap; /* allows items to wrap on smaller screens */
+    justify-content: center;
+    gap: 20px; /* space between columns */
+}
+.course .course-col {
+    flex: 1 1 300px; /* responsive: min 300px width, flex grows */
+    background-color: red; /* optional card background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+.course .course-col h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.course .course-col p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+        /* Icons */
+        .menu-icon {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .course h1.we {
+        font-size: 1.8rem;
+    }
+
+    .course .course-col {
+        padding: 15px;
+    }
+
+            .nav-links {
+                position: absolute;
+                top: 60px;
+                right: -100%;
+                background: #333;
+                width: 200px;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: 0.3s;
+            }
+            .nav-links.show {
+                right: 0;
+            }
+
+            .nav-links ul {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+        }
+
+        @media (max-width: 480px) {
+    .course h1.we {
+        font-size: 1.5rem;
+    }
+
+    .course .course-col {
+        flex: 1 1 100%; /* stack columns vertically on very small screens */
+        text-align: center;
+    }
+}
+
+
+
+
+</style>
+
+<!-- emailJS -->
+
+<!-- <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "YOUR_PUBLIC_KEY",
+      });
+   })();
+</script> -->
+
+
+ 
+</head>
+
+
+<body>
+    <section class="header">
+    
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars" id="open-menu"></i>
+            <i class="fa-solid fa-circle-xmark" id="close-menu" style="display:none;"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <ul>
+                <li><a href="./index.html">HOME</a></li>
+                <li><a href="./courses.html">COURSES</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+                <li><a href="./form.html">PORTAL</a></li>
+            </ul>
+        </div>
+    </nav>    
+        <nav>
+        <a href="#" class="logo"><img src="./img/logo.png" alt="image"></a>
+
+
+        <div class="text-box">
+            <h1> Edford university </h1> 
+            <p> welcome to Edford University, unvil your potential,
+               brodean your horizion, and thrive in a dynamic learning community
+                transformation.               </p>
+            <a href="./login.html" class="btn"> Register Online </a>
+
+        </div>
+    </section>
+
+           <!-- ------ COURSES-------- -->
+            
+    <section class="course">
+        <h1 class="we">  courses we offer   <h1>
+        <!-- <p> like medical lab sciencetist, phyical science, estate management, bio-chemistry and many more. </p> -->
+
+        <div class="row">
+
+            <div class="course-col"> 
+                <h3> Intermidate</h3>
+                <p>for decades, Eduford college has improved the health of our community, one 
+                    gradute at a time. The joaann McGrth  School of Nursing and helth professions,  one of the largest
+                    Nursing school  
+                                        
+                      </p>
+            </div>
+            <div class="course-col"> 
+                <h3> Post Graduate </h3>
+                <p> Building on our strong roots in ledership, health care and education is proud to offer an array 
+                    of coed grduate programs for women who are to advance their creers and grow as leaders.   </p> 
+            </div>
+
+
+            <div class="course-col"> 
+                <h3> Degree/Phd </h3>
+                <p>  The Eduford, as one of the largest nursing schools in wisconsin, offers  wide array of fully accredited 
+                   nursing programs.    </p>
+            </div>
+
+        </div>
+
+    </section> 
+
+         <!-- campus  -->
+     <section class="campus">
+        <h1> Faculty </h1>
+        <p>  Here is a list of some of the faculties at Edford university </p>
+
+        <div class="row">
+            <div class="campus-col">
+                <img src="./img/fa-1.jpg" alt="image">
+                <div class="layout">
+                    <h3> Faculty of science and computing</h3>
+                </div>
+            </div>
+
+            <div class="campus-col">
+                <img src="./img/fa-2.jpg" alt="image">
+                
+                <div class="layout">
+                    <h3> Faculty of Art,management and social science </h3>
+                </div>
+            </div>
+
+            <div class="campus-col">
+                <img src="./img/fa_3.png" alt="image">
+                <div class="layout">
+                    <h3 class="science"> Faculty of natural science </h3>
+                </div>
+            </div>
+
+        </div>
+
+     </section>
+
+ </section> 
+
+
+<section >
+<!-- facilities -->
+
+<section class="facilities">
+    <h1> facilities</h1>
+    <p> </p>
+                <div class="row">
+
+        <div class="facilities-col">
+        <img src="./img/cafeteria.png">
+        <p>  cafeteria  </p>
+        <h3> fuel your journey with Goodness,healthy choice  and happy tummies </h3>
+                </div>
+
+                <div class="facilities-col">
+        <img src="./img/img_5.jpeg" alt="image">
+        <p> Conference Hall </p>
+        <h3> unlock wisdom, empowering innovations. your gate way to ecellence!   </h3>
+                </div>
+
+                <div class="facilities-col">
+        <img src="./img/basketball.png" alt="image">
+        <p> Basket ball Cort</p>
+        <h3> Basket ball</h3>
+                </div>
+                         </div>
+
+</section>
+<!---------------------------- tesstimonies -------------------->
+<section class="testmonies"> 
+    <h1> what our student says.<h1>
+        <!-- <h1> we have  proper educational systems over the years. Eduford is the best.</h1>  -->
+
+        <div class="testmonies-col">
+            <img src="./img/pillar-5 (2).jpg" alt="image">
+            
+            <div class="text">
+                <p> My journey at Eduford was transformative. The outstanding faculty
+                    vibrant campus life, and myriad career opportunity shaped me into who i am today.
+                </p>
+                    <h3>Edward </h3>
+                    <i class="fa-solid fa-star" style="color:red "></i>
+                    <i class="fa-solid fa-star" style="color:red"></i>
+                    <i class="fa-solid fa-star"  style="color:red"></i>
+                    <i class="fa-solid fa-star" style="color:red"></i>
+                    <i class="fa-solid fa-star-half-o" style="color:red"></i>
+            </div>
+        </div>
+
+        <div class="testmonies-col">
+            <!-- <img src="./img/tt_1.jpeg"> -->
+             <img src="./img/tt_1.jpg" alt="image">
+            
+            <div class="text">
+                <p> my time at Eduforrd was enriching before measuring with dynamic learning enivironment 
+                    lectures, and hands on experiences. i am equipped to succeed in the business word.  </p>
+                    <h3>joaann</h3>
+                    <i class="fa-solid fa-star" style="color:red " ></i>
+                    <i class="fa-solid fa-star" style="color:red "></i>
+                    <i class="fa-solid fa-star" style="color:red "></i>
+                    <i class="fa-solid fa-star" style="color:red "></i>
+                    <i class="fa-solid fa-star" style="color:red "></i>
+            </div>
+        </div> 
+         
+    </section>
+    <!-- call to  action  --> 
+     <section class="call-to-action"> 
+        <h1>  Enroll for our various courses online </h1> 
+        <a href="">CONTACT US </a>
+
+         
+     </section>
+
+
+    
+<script src="uni.js">
+    
+   
+</script>
+
+</body>
+</html>

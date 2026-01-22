@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="star.css">
+ <script src="https://kit.fontawesome.com/f08ef06bb1.js" crossorigin="anonymous"></script>
+<title>registertion site  </title>
+
+<style>
+
+    .header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(5,8,30,0.8)), url(img/img_7.jpeg) ;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+
+}
+.us {
+    text-align: center;
+}
+.oxf {
+    text-align: center;
+    color: rgb(200, 200, 202);
+    padding: 1rem;
+    background: black;
+    margin-top: 3rem;
+}
+nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fd38;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav .logo img {
+            height: 40px;
+        }
+
+        .nav-links ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Icons */
+        .menu-icon {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                top: 60px;
+                right: -100%;
+                background: #333;
+                width: 200px;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: 0.3s;
+            }
+
+            .nav-links.show {
+                right: 0;
+            }
+
+            .nav-links ul {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+        }
+
+
+</style>
+
+</head>
+
+
+<body>
+
+    <html>
+
+
+    <section class="header">
+        <nav>
+        <a href="#" class="logo"><img src="./img/logo.png" alt="Logo"></a>
+
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars" id="open-menu"></i>
+            <i class="fa-solid fa-circle-xmark" id="close-menu" style="display:none;"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <ul>
+                <li><a href="./index.html">HOME</a></li>
+                <li><a href="./courses.html">COURSES</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+                <li><a href="./form.html">PORTAL</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+
+                
+        <div class="text-box">
+            <h1> our COURSES</h1> 
+            
+
+        </div>
+    </section>
+
+    
+
+      <div class="row">
+
+            <div class="course-col"> 
+                <h3>Undergradute programs </h3>
+                <p>for decades, Eduford college has improved the health of our community, one 
+                    gradute at a time. The joaann McGrth  School of Nursing and helth professions,  one of the largest
+                    Nursing school  
+                                        
+                      </p>
+            </div>
+
+
+            <div class="course-col"> 
+                <h3> Post Graduate </h3>
+                <p> Building on our strong roots in ledership, health care and education is proud to offer an array 
+                    of patriotic grduate programs for women who are to advance their creers and grow as leaders.   </p> 
+            </div>
+
+
+            <div class="course-col"> 
+                <h3> Degree/Phd </h3>
+                <p>  The Eduford, as one of the largest nursing schools in wisconsin, offers  wide array of fully accredited 
+                   nursing programs.    </p>
+            </div>
+
+        </div>
+
+        <div class="us">
+                <h1 class="about"> about us </h1>
+                <p> we are leading research university with  heart.<br>
+                 founded in the decade that the us constitution was signed, we're the nation's oldest catholic and jesuit university.<br>
+                    we're a community of people who bridge our disperate experience and identities.
+                </p>
+                </div>
+
+                <p class="oxf"> Designed by <span class="funds">| OXYGEN FUNDS</span> </p>
+
+
+
+
+    </section>
+
+
+
+
+
+
+    
+    </html>
+
+
+<script src="uni.js"> 
+    
+</script>
+   
+
+</body>

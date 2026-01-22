@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>contact page </title>
+
+<!-- emailJS -->
+
+
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "YOUR_PUBLIC_KEY",
+      });
+   })();
+</script>
+
+
+<style>
+
+ 
+nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #333;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav .logo img {
+            height: 40px;
+        }
+
+        .nav-links ul {
+            list-style: none; 
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Icons */
+        .menu-icon {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                top: 60px;
+                right: -100%;
+                background: #333;
+                width: 200px;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: 0.3s;
+            }
+
+            .nav-links.show {
+                right: 0;
+            }
+
+            .nav-links ul {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+        }
+
+
+    
+
+</style>
+
+
+
+
+</head>
+
+
+
+
+<body>
+
+    <nav>
+        <a href="#" class="logo"><img src="./img/logo.png" alt="Logo"></a>
+
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars" id="open-menu"></i>
+            <i class="fa-solid fa-circle-xmark" id="close-menu" style="display:none;"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <ul>
+                <li><a href="./index.html">HOME</a></li>
+                <li><a href="./courses.html">COURSES</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+                <li><a href="./form.html">PORTAL</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    
+
+     <section class="contact-form" id="contact">
+                
+                <form action="#">
+                    <h2 class="contact-me">Contact <span> </span> </h2>
+
+                    <div class="input-box"  id="input-box">
+                        <input type="text" 
+                        placeholder="Full Name" required>
+                        <input type="email"
+                        placeholder="Email">
+                        
+                    </div>
+
+                    <div class="input-box"  id="input-box">
+                        <input type="number"
+                        placeholder="Phone Number" required>
+                        <input type="text"
+                        placeholder="Subject">
+                    </div>
+
+                    <textarea name="#" id="textarea" cols="30"
+                    rows="10" placeholder="Your Message" required></textarea> 
+
+                    <input type="submit" id="submit" value="Send Message" class="btn-4" style="color: blue; " >
+
+                </form>
+                <div class="us">
+                <h1 class="about"> about us </h1>
+                <p> we are leading research university with  heart.<br>
+                 founded in the decade that the us constitution was signed, we're the nation's oldest catholic and jesuit university.<br>
+                    we're a community of people who bridge our disperate experience and identities.
+                  <br>   Meet the people and places that makes Eduford home.
+                </p>
+                </div>
+            </section> 
+
+<script src="uni.js"> 
+   emailjs.send("service_mf6ek3e","template_mbfjsso", parms).then(alert("Email sent successfully"));
+    alert("Email sent successfully");
+
+</script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
