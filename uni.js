@@ -33,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
     
     // End of DOMContentLoaded with hamburger menu
 
-
     const navLinks = document.getElementById('nav-links');
         const openMenu = document.getElementById('open-menu');
         const closeMenu = document.getElementById('close-menu');
@@ -75,7 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
     //     }
     // }, 1000);
 
-    // ===== Form Validation =====
+    // ===== Form Validation for login  =====
     const form = document.getElementById('formcontainer');
     const fullname = document.getElementById('fullname');
     const email = document.getElementById('Email');
@@ -156,10 +155,49 @@ document.addEventListener("DOMContentLoaded", () => {
         validateInputs();
     });
 
+    //  FORM VALIDATION FOR FORM PAGE 
+    const loginfor = document.getElementById('submitting-form');
 
-    // End of DOMContentLoaded with hamburger menu
+    const alwaysvalid = email => {
+         const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+        return re.test(String(email).toLowerCase());
+
+    }
 
 
+     const goError = (element, message) => {
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector('.error');
+        errorDisplay.innerText = message;
+        inputControl.classList.add('error');
+        inputControl.classList.remove('success');
+    };
+
+    const goSuccess = element => {
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector('.error');
+        errorDisplay.innerText = '';
+        inputControl.classList.add('success');
+        inputControl.classList.remove('error');
+    };
+
+
+
+
+
+    const validateemail = email => {
+        const emailValue = email.Value.email.trim ();
+
+         if (emailValue === '') {
+            goError(email, 'Email is required');
+        } else if (!isValidEmail(emailValue)) {
+            setError(email, 'Provide a valid email address');
+        } else {
+            goSuccess(email);
+        }
+        alert('verfication success')
+
+   
 
     // const navLinks = document.getElementById('nav-links');
     //     const openMenu = document.getElementById('open-menu');
@@ -180,7 +218,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-});
+}});
 
 
 
